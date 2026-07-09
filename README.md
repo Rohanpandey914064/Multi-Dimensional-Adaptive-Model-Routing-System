@@ -162,7 +162,7 @@ Because `Cq`, `Pm`, and the weights are all decoupled, these can be tuned — or
 
 ## Diagram
 
-![M-AMRS routing pipeline](assets/M-AMRS_diagram.png)
+![M-AMRS routing pipeline](M-AMRS_diagram.png)
 
 *Figure 1. M-AMRS routing pipeline — from query to final response. The example above traces the query through requirement prediction, capability matching, AMRS scoring, and final selection, with Model B winning at a score of 0.84.*
 
