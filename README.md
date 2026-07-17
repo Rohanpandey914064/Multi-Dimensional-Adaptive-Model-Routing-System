@@ -166,8 +166,6 @@ Because `Cq`, `Pm`, and the weights are all decoupled, these can be tuned — or
 
 *Figure 1. M-AMRS routing pipeline — from query to final response. The example above traces the query through requirement prediction, capability matching, AMRS scoring, and final selection, with Model B winning at a score of 0.84.*
 
----
-
 ## Notes
 
 - All vector dimensions are normalized to `[0, 1]`, so `Match(q, m)` (cosine similarity) is also bounded in `[0, 1]` for non-negative profiles.
